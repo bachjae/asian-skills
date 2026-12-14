@@ -4,10 +4,5 @@
   "author": {
     "name": "bachjae"
   },
-  "repository": "https://github.com/bachjae/asian-skills",
-  "skills": [
-    "./skills/planning",
-    "./skills/engineering",
-    "./skills/agents"
-  ]
+  "repository": "https://github.com/bachjae/asian-skills"
 }

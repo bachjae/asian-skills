@@ -4,8 +4,5 @@
   "author": {
     "name": "bachjae"
   },
-  "repository": "https://github.com/bachjae/asian-skills",
-  "skills": [
-    "./skills/app"
-  ]
+  "repository": "https://github.com/bachjae/asian-skills"
 }
