@@ -4,12 +4,5 @@
   "author": {
     "name": "bachjae"
   },
-  "repository": "https://github.com/bachjae/asian-skills",
-  "skills": [
-    "./skills/design",
-    "./skills/motion",
-    "./skills/ui-review",
-    "./skills/seo",
-    "./skills/vercel"
-  ]
+  "repository": "https://github.com/bachjae/asian-skills"
 }
